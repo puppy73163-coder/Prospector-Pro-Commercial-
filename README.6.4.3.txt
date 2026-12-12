@@ -1,0 +1,1 @@
+Upload index.html and the entire mines folder to the same GitHub Pages repository root. Keep existing icons, manifest and service worker. Open via HTTPS GitHub Pages, not Files preview. Back up old index first. Historical records are not proof of active mining.
